@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bsnros0c6cc1l"]
+
+[node name="Word" type="Node2D" unique_id=210339023]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2030400153]

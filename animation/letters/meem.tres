@@ -1,0 +1,79 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dqddrymxkjpk0"]
+
+[ext_resource type="Texture2D" uid="uid://cy643sl11p037" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00000.png" id="1_2ad5x"]
+[ext_resource type="Texture2D" uid="uid://duel2jhnq1srw" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00001.png" id="2_cixjd"]
+[ext_resource type="Texture2D" uid="uid://dlvedoubryjoj" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00002.png" id="3_hfk6v"]
+[ext_resource type="Texture2D" uid="uid://cc6aukocw734m" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00003.png" id="4_jnhwe"]
+[ext_resource type="Texture2D" uid="uid://bs1c5vusdk7qt" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00004.png" id="5_te237"]
+[ext_resource type="Texture2D" uid="uid://c7232sjnyx88q" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00005.png" id="6_eku36"]
+[ext_resource type="Texture2D" uid="uid://4q0fwrch2fk6" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00006.png" id="7_qawfq"]
+[ext_resource type="Texture2D" uid="uid://ljhxc2kxanpo" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00007.png" id="8_end4k"]
+[ext_resource type="Texture2D" uid="uid://ch3av7lhuhva0" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00008.png" id="9_e6f6l"]
+[ext_resource type="Texture2D" uid="uid://cdvx5y8fsj4a7" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00009.png" id="10_4hohu"]
+[ext_resource type="Texture2D" uid="uid://crs2ibqiy8crj" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00010.png" id="11_b7ks4"]
+[ext_resource type="Texture2D" uid="uid://h0isj68bjqyd" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00011.png" id="12_oyhvi"]
+[ext_resource type="Texture2D" uid="uid://c01a3d6j4d3at" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00012.png" id="13_eay2h"]
+[ext_resource type="Texture2D" uid="uid://dosrvsn85gkb5" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00013.png" id="14_lwsfy"]
+[ext_resource type="Texture2D" uid="uid://s5xlssfx2mom" path="res://project/assets/letters/Anim/24-Meem/24-Meem_00014.png" id="15_whomq"]
+[ext_resource type="Texture2D" uid="uid://cg4t2jrs52fb1" path="res://project/assets/letters/Idle/24-Meem/Meem.png" id="16_y4q02"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2ad5x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_cixjd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hfk6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jnhwe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_te237")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_eku36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_qawfq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_end4k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_e6f6l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4hohu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_b7ks4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_oyhvi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_eay2h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_lwsfy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_whomq")
+}],
+"loop": 1,
+"name": &"dragging",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_y4q02")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]

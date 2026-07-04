@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bu7p7jjx6h87f"]
+
+[ext_resource type="Script" uid="uid://c8s7asmu5mjah" path="res://project/scripts/next_button.gd" id="1"]
+
+[node name="NextButton" type="Button" unique_id=356747584]
+offset_right = 8.0
+offset_bottom = 8.0
+script = ExtResource("1")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

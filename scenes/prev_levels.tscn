@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b86bk0ndarwsj"]
+
+[ext_resource type="Script" uid="uid://djgh4rtxgola7" path="res://project/scripts/prev_levels.gd" id="1_klem3"]
+
+[node name="PrevLevels" type="Button" unique_id=854546015]
+accessibility_name = "button_left"
+text = "<"
+script = ExtResource("1_klem3")

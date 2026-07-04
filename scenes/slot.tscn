@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bafklrewwfn1y"]
+
+[ext_resource type="Script" uid="uid://dk7yvs7mtmyn5" path="res://project/scripts/slot.gd" id="1"]
+
+[node name="Slot" type="Area2D" unique_id=689906937 groups=["slots"]]
+script = ExtResource("1")
+
+[node name="Width" type="CollisionShape2D" parent="." unique_id=531770613]

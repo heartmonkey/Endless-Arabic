@@ -1,0 +1,139 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://deew3kvwn3wqm"]
+
+[ext_resource type="Texture2D" uid="uid://4j6uun4yqpbi" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00000.png" id="1_osq41"]
+[ext_resource type="Texture2D" uid="uid://cpty3rjdmokxh" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00001.png" id="2_1jp54"]
+[ext_resource type="Texture2D" uid="uid://co3hbl1grq3iv" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00002.png" id="3_jtiyx"]
+[ext_resource type="Texture2D" uid="uid://dcspamj7ss1yd" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00003.png" id="4_1xjwl"]
+[ext_resource type="Texture2D" uid="uid://cgeqwt0w6j03e" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00004.png" id="5_xq6pk"]
+[ext_resource type="Texture2D" uid="uid://btrgdtkbosxre" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00005.png" id="6_0e2wn"]
+[ext_resource type="Texture2D" uid="uid://byrwaej3a40y4" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00006.png" id="7_n03bi"]
+[ext_resource type="Texture2D" uid="uid://cnombgpxhd56y" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00007.png" id="8_y4cog"]
+[ext_resource type="Texture2D" uid="uid://ckep38umklfhh" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00008.png" id="9_tymu5"]
+[ext_resource type="Texture2D" uid="uid://dvip2u2k3u4t3" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00009.png" id="10_sprwp"]
+[ext_resource type="Texture2D" uid="uid://bglkfwgfd6xby" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00010.png" id="11_wpjbo"]
+[ext_resource type="Texture2D" uid="uid://c1wuhilbec8s3" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00011.png" id="12_ieb51"]
+[ext_resource type="Texture2D" uid="uid://d27t3eub33hts" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00012.png" id="13_w0aim"]
+[ext_resource type="Texture2D" uid="uid://ch8rfgi0jidry" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00013.png" id="14_gtsav"]
+[ext_resource type="Texture2D" uid="uid://ccbnfmqt38r3r" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00014.png" id="15_2m7xa"]
+[ext_resource type="Texture2D" uid="uid://cfnbn58w8logx" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00015.png" id="16_gxorw"]
+[ext_resource type="Texture2D" uid="uid://b1m4jmih5s400" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00016.png" id="17_r4qik"]
+[ext_resource type="Texture2D" uid="uid://fumgyo0fwos2" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00017.png" id="18_xw5h5"]
+[ext_resource type="Texture2D" uid="uid://c31320vh571a4" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00018.png" id="19_vumdq"]
+[ext_resource type="Texture2D" uid="uid://fp1ed037b1tl" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00019.png" id="20_25vw1"]
+[ext_resource type="Texture2D" uid="uid://cotd28tw6r063" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00020.png" id="21_x0t21"]
+[ext_resource type="Texture2D" uid="uid://dxfmp0vfe5qur" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00021.png" id="22_jju5g"]
+[ext_resource type="Texture2D" uid="uid://chqyktiw4dst0" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00022.png" id="23_hr7np"]
+[ext_resource type="Texture2D" uid="uid://niubkjvyvgte" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00023.png" id="24_cxget"]
+[ext_resource type="Texture2D" uid="uid://ba65xv0bsggsm" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00024.png" id="25_xd3ug"]
+[ext_resource type="Texture2D" uid="uid://cllqlfi46x8mg" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00025.png" id="26_e5p0v"]
+[ext_resource type="Texture2D" uid="uid://be3pybc0v7xw4" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00026.png" id="27_j8obw"]
+[ext_resource type="Texture2D" uid="uid://cfm7jldgo1xhr" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00027.png" id="28_8jcht"]
+[ext_resource type="Texture2D" uid="uid://doxi7acq0wty" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00028.png" id="29_hghbi"]
+[ext_resource type="Texture2D" uid="uid://cxkkrl7ugvis5" path="res://project/assets/letters/Anim/04-Tha/04-Tha_00029.png" id="30_eeu52"]
+[ext_resource type="Texture2D" uid="uid://drsinnhidogpw" path="res://project/assets/letters/Idle/04-Tha/Tha.png" id="31_ln6x0"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_osq41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_1jp54")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_jtiyx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1xjwl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xq6pk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_0e2wn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_n03bi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_y4cog")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_tymu5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_sprwp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wpjbo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ieb51")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_w0aim")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_gtsav")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_2m7xa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_gxorw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_r4qik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_xw5h5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_vumdq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_25vw1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_x0t21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_jju5g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_hr7np")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_cxget")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_xd3ug")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_e5p0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_j8obw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_8jcht")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_hghbi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_eeu52")
+}],
+"loop": 1,
+"name": &"dragging",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("31_ln6x0")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]

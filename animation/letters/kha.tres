@@ -1,0 +1,79 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://1xi558tdkgev"]
+
+[ext_resource type="Texture2D" uid="uid://d21bn78uriihu" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00000.png" id="1_75gp2"]
+[ext_resource type="Texture2D" uid="uid://b46l0a5kmmh4" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00001.png" id="2_1lkp7"]
+[ext_resource type="Texture2D" uid="uid://corl2fuy66fy7" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00002.png" id="3_ycmxs"]
+[ext_resource type="Texture2D" uid="uid://cggfi8c6j5jmx" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00003.png" id="4_40ec5"]
+[ext_resource type="Texture2D" uid="uid://ov0314ubbgfs" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00004.png" id="5_cputv"]
+[ext_resource type="Texture2D" uid="uid://ecwcyw4gfyhs" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00005.png" id="6_kax51"]
+[ext_resource type="Texture2D" uid="uid://by7ou2rpeqysb" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00006.png" id="7_5ffv2"]
+[ext_resource type="Texture2D" uid="uid://c0u6fdrknsaja" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00007.png" id="8_l6gpb"]
+[ext_resource type="Texture2D" uid="uid://bwhn8cuyo2pmm" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00008.png" id="9_q027i"]
+[ext_resource type="Texture2D" uid="uid://cbx5bh6lewoej" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00009.png" id="10_0inju"]
+[ext_resource type="Texture2D" uid="uid://cnhqgdrmwndms" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00010.png" id="11_ce5hq"]
+[ext_resource type="Texture2D" uid="uid://dc8axdi8v4q1d" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00011.png" id="12_huy21"]
+[ext_resource type="Texture2D" uid="uid://kpfjjfo8nb6w" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00012.png" id="13_gtrtm"]
+[ext_resource type="Texture2D" uid="uid://do0q0ugbbcwdx" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00013.png" id="14_qh2dj"]
+[ext_resource type="Texture2D" uid="uid://v5hcqtk1hov8" path="res://project/assets/letters/Anim/07-Kha/07-Kha_00014.png" id="15_ga176"]
+[ext_resource type="Texture2D" uid="uid://c4x6x04r31at0" path="res://project/assets/letters/Idle/07-Kha/Kha.png" id="16_euvyl"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_75gp2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_1lkp7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ycmxs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_40ec5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_cputv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_kax51")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5ffv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_l6gpb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_q027i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_0inju")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ce5hq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_huy21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_gtrtm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_qh2dj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ga176")
+}],
+"loop": 1,
+"name": &"dragging",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_euvyl")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]

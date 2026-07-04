@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b1mj1pq2rridy"]
+
+[ext_resource type="Script" uid="uid://y47ybx7nyiwr" path="res://project/scripts/next_levels.gd" id="1_ath4r"]
+
+[node name="NextLevels" type="Button" unique_id=854546015]
+accessibility_name = "button_left"
+text = "<"
+script = ExtResource("1_ath4r")

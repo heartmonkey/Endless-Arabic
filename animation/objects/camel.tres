@@ -1,0 +1,130 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b2k52fvnlrkq"]
+
+[ext_resource type="Texture2D" uid="uid://c6khjunlu852" path="res://project/assets/object/01 Alif/Camel/01A Camel_00000.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://kgk6ccebm4hu" path="res://project/assets/object/01 Alif/Camel/01A Camel_00001.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bo48u7ocmekdo" path="res://project/assets/object/01 Alif/Camel/01A Camel_00002.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cw1t03g488qsy" path="res://project/assets/object/01 Alif/Camel/01A Camel_00003.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://bigiyr4ashmbn" path="res://project/assets/object/01 Alif/Camel/01A Camel_00004.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://c40c8geee7qc6" path="res://project/assets/object/01 Alif/Camel/01A Camel_00005.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bd5bm1nyfqpqk" path="res://project/assets/object/01 Alif/Camel/01A Camel_00006.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://c72o066l8aegl" path="res://project/assets/object/01 Alif/Camel/01A Camel_00007.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://dvga2thyropcj" path="res://project/assets/object/01 Alif/Camel/01A Camel_00008.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://834b6sn8cukn" path="res://project/assets/object/01 Alif/Camel/01A Camel_00009.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://c51mmr4de46jy" path="res://project/assets/object/01 Alif/Camel/01A Camel_00010.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://c250xqleod4p6" path="res://project/assets/object/01 Alif/Camel/01A Camel_00011.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://bhqjmuvhkjtrf" path="res://project/assets/object/01 Alif/Camel/01A Camel_00012.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://btiamii7bcwnu" path="res://project/assets/object/01 Alif/Camel/01A Camel_00013.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://c3plxr8en4jqx" path="res://project/assets/object/01 Alif/Camel/01A Camel_00014.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://cf0m1csy8e5dn" path="res://project/assets/object/01 Alif/Camel/01A Camel_00015.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://nfnphdgulsdh" path="res://project/assets/object/01 Alif/Camel/01A Camel_00016.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://c83wywu8e5bqj" path="res://project/assets/object/01 Alif/Camel/01A Camel_00017.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://bi3b6afoic0rd" path="res://project/assets/object/01 Alif/Camel/01A Camel_00018.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://bq23buw5s53sk" path="res://project/assets/object/01 Alif/Camel/01A Camel_00019.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://w30loocj36nj" path="res://project/assets/object/01 Alif/Camel/01A Camel_00020.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://gvdh6q421b14" path="res://project/assets/object/01 Alif/Camel/01A Camel_00021.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://bb3lh6hb0mp65" path="res://project/assets/object/01 Alif/Camel/01A Camel_00022.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://rypfl2i1rt58" path="res://project/assets/object/01 Alif/Camel/01A Camel_00023.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://bnty0t381gfxf" path="res://project/assets/object/01 Alif/Camel/01A Camel_00024.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://d1gej3iieauf1" path="res://project/assets/object/01 Alif/Camel/01A Camel_00025.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://ddepl7wefb4wv" path="res://project/assets/object/01 Alif/Camel/01A Camel_00026.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://7mfkjfbekem1" path="res://project/assets/object/01 Alif/Camel/01A Camel_00027.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://d81q8pvigiv" path="res://project/assets/object/01 Alif/Camel/01A Camel_00028.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://xe31ttkkb30b" path="res://project/assets/object/01 Alif/Camel/01A Camel_00029.png" id="30"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30")
+}],
+"loop": true,
+"name": &"act",
+"speed": 5.0
+}]

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dvu6yqtct2bjb"]
+
+[ext_resource type="Script" uid="uid://nvgyw3i774bj" path="res://project/scripts/letter.gd" id="1"]
+
+[node name="LetterTest" type="Area2D" unique_id=116341161 groups=["draggable"]]
+script = ExtResource("1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1394650792]
+z_index = 999
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1809945321]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1830574732]
+volume_db = 10.0

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bgx8rkyrnkmdf"]
+
+[ext_resource type="Script" uid="uid://c8b2m01ljk2dm" path="res://project/scripts/confetti.gd" id="1_n5iio"]
+
+[sub_resource type="ImageTexture" id="ImageTexture_1qpvm"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_d8ru3"]
+particle_flag_disable_z = true
+gravity = Vector3(0, 98, 0)
+
+[node name="Confetti" type="Node2D" unique_id=1793462727]
+script = ExtResource("1_n5iio")
+
+[node name="GPU" type="GPUParticles2D" parent="." unique_id=947325942]
+emitting = false
+amount = 500
+sub_emitter = NodePath(".")
+texture = SubResource("ImageTexture_1qpvm")
+lifetime = 2.0
+one_shot = true
+process_material = SubResource("ParticleProcessMaterial_d8ru3")

@@ -1,0 +1,130 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cos0w6uhhd65q"]
+
+[ext_resource type="Texture2D" uid="uid://j31xiodhq4vu" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00000.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://b2jthp5isgkhw" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00001.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://drlttyr3dxca1" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00002.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cn5t7plmryt8g" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00003.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://c47tk4hh2pddr" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00004.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://cnhg2r6es2j1o" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00005.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://1plnkc1i0ew4" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00006.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://7x5ynmkg5af3" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00007.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://bntq17bx28fho" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00008.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://b3rv3ovd8xsft" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00009.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://dathhmx0pyexa" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00010.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://t7xshpf560tx" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00011.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://dkd8mec6kmbw8" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00012.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://dbxibs3c1wsfe" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00013.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://6pke63tf2r0j" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00014.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://cvugjpb2tic6w" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00015.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://ul66xhxi0p7f" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00016.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://cfmpntre14o2d" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00017.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://dpiplac8gvcjc" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00018.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://cyg7qilhjykxq" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00019.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://d3128x35sbbv1" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00020.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://bgs26sq81m2wi" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00021.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://k2e01tnyfndr" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00022.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://diwx006uwwc1t" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00023.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://6m4lxenc1abv" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00024.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://c2qs2ex4fucds" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00025.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://rt7p67pjdwie" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00026.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://dsewd7lw0ggq4" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00027.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://coiii3hhg32pu" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00028.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://cmc5r5xhti8e5" path="res://project/assets/object/01 Alif/He Eats/01A He Ate_00029.png" id="30"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30")
+}],
+"loop": true,
+"name": &"act",
+"speed": 5.0
+}]

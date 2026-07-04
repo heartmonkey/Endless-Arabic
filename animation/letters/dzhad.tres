@@ -1,0 +1,79 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c2wpva0ov0a7k"]
+
+[ext_resource type="Texture2D" uid="uid://br83f4pkv7837" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00000.png" id="1_oqt1g"]
+[ext_resource type="Texture2D" uid="uid://cr8qg406mjyu0" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00001.png" id="2_dijcy"]
+[ext_resource type="Texture2D" uid="uid://nk2nlgmtiwah" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00002.png" id="3_7xbvu"]
+[ext_resource type="Texture2D" uid="uid://b3b2hq4wvw08q" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00003.png" id="4_yciad"]
+[ext_resource type="Texture2D" uid="uid://c1xebatq64yao" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00004.png" id="5_qn4l1"]
+[ext_resource type="Texture2D" uid="uid://baixp7sjthsjl" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00005.png" id="6_l8e3h"]
+[ext_resource type="Texture2D" uid="uid://2wgp3u38qlxb" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00006.png" id="7_ikhyw"]
+[ext_resource type="Texture2D" uid="uid://cng0ox175ucls" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00007.png" id="8_525j3"]
+[ext_resource type="Texture2D" uid="uid://uny8of5c4b63" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00008.png" id="9_tbw8r"]
+[ext_resource type="Texture2D" uid="uid://cdsrcj7kq0dbv" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00009.png" id="10_qsm1y"]
+[ext_resource type="Texture2D" uid="uid://dd16duuv7rytm" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00010.png" id="11_gac2j"]
+[ext_resource type="Texture2D" uid="uid://c3fyash4tdeqe" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00011.png" id="12_84ox6"]
+[ext_resource type="Texture2D" uid="uid://ci6le3ax6jo7y" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00012.png" id="13_myvml"]
+[ext_resource type="Texture2D" uid="uid://btg8jprgsbfrd" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00013.png" id="14_1bymo"]
+[ext_resource type="Texture2D" uid="uid://cfqq7mmfww8hq" path="res://project/assets/letters/Anim/15-Dzhad/15-Dzhad_00014.png" id="15_ua3my"]
+[ext_resource type="Texture2D" uid="uid://bl06reif7kva8" path="res://project/assets/letters/Idle/15-Dzhad/Dzhad.png" id="16_u47b1"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_oqt1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_dijcy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_7xbvu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_yciad")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_qn4l1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_l8e3h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ikhyw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_525j3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_tbw8r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_qsm1y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_gac2j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_84ox6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_myvml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_1bymo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ua3my")
+}],
+"loop": 1,
+"name": &"dragging",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_u47b1")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 1.0
+}]

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d1k27isaooygm"]
+
+[ext_resource type="Script" uid="uid://blts3tsksi58x" path="res://project/scripts/oldgameplay.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bang88l8lxx23" path="res://project/assets/background/background-edited.png" id="2"]
+
+[node name="GameplayTest" type="Node2D" unique_id=1253617819]
+script = ExtResource("1")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1134564736]
+offset_right = 1760.0
+offset_bottom = 992.0
+accessibility_name = "Background"
+texture = ExtResource("2")
+
+[node name="DraggableLetterGroupTest" type="Node2D" parent="." unique_id=1703562919]
+
+[node name="PlaceholderGroupTest" type="Node2D" parent="." unique_id=1341302670]
+
+[node name="ObjectGroup" type="Node2D" parent="." unique_id=2081053432]
+
+[node name="WordGroup" type="Node2D" parent="." unique_id=499335977]
